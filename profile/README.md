@@ -1,7 +1,8 @@
+<img src="https://github.com/user-attachments/assets/66c355e8-f93d-44c8-9829-28fa6829be58" alt="Logo MICIU" width="400" height="auto">
+
 # Proyecto ROBOT-TALK
 
 ## Reconocimiento del origen robótico de textos. Automatización de tareas y conocimiento lingüístico
-
 ### Proyecto PID2022-140897OB-I00 financiado por MICIU/AEI /10.13039/501100011033/ y por FEDER Una manera de hacer Europa
 
 ROBOT-TALK es un proyecto multidisciplinar de investigación aplicada orientado a la transición digital para determinar de manera semiautomática si los textos digitales “han sido elaborados sin intervención humana mediante procesos automatizados” (cap. XV.2 [Carta Derechos Digitales, 2021](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2021/140721-Carta_Derechos_Digitales_RedEs.pdf)). Se trata, básicamente, de realizar un “Test de Turing” a los textos digitales ([Turing, 1950](https://courses.cs.umbc.edu/471/papers/turing.pdf)). Sus resultados ayudarán a garantizar el derecho a recibir información veraz ([Carta Derechos Digitales, 2021](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2021/140721-Carta_Derechos_Digitales_RedEs.pdf)), y a asegurar la transparencia de la información. Asimismo, el proyecto contribuirá a la generación de conocimiento científico en lingüística forense y lingüística computacional con aplicaciones en ciberseguridad al detectar si detrás de un texto está un agente humano o una máquina.
