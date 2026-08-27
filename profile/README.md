@@ -1,6 +1,7 @@
 <img src="https://github.com/user-attachments/assets/66c355e8-f93d-44c8-9829-28fa6829be58" alt="Logo MICIU" width="400" height="auto">
 
 # Proyecto ROBOT-TALK
+[Página web del proyecto](https://www.ucm.es/robottalk/)
 
 ## Reconocimiento del origen robótico de textos. Automatización de tareas y conocimiento lingüístico
 ### Proyecto PID2022-140897OB-I00 financiado por MICIU/AEI /10.13039/501100011033/ y por FEDER Una manera de hacer Europa
@@ -18,3 +19,7 @@ El objetivo del proyecto es definir una metodología sustentada en conocimiento 
   <li>Realización de una prueba de concepto para verificar la eficacia de la propuesta</li>
 </ol>
 
+## Repositorios
+* [Demo del Panel Analítico Robot-Talk](https://github.com/Robot-Talk/robottalk_dashboard)
+* [Corpus Robot-Talk](https://github.com/Robot-Talk/main_corpus)
+* [Corpus Robot-Talk TRAD](https://github.com/Robot-Talk/trad_corpus)
